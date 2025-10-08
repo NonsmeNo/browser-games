@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="scripts/settings.js"></script>
+    <script defer src="scripts/game.js" type="module"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>TETRIS</h1>
+        <div class="grid">
+            <!-- 10 столбцов x 20 строк -->
+        </div>
+
+        <div class="control-panel">
+            <div class="score-container">
+                <div>
+                    Score: <span id="score">0</span>
+                </div>
+                <div>
+                    Best score: <span id="best-score">0</span>
+                </div>
+            </div>
+
+            <div class="toggle-container">
+                <label class="toggle-switch">
+                    <span class="label-text">Light mode</span>
+                    <input type="checkbox" class="light-mode-toggle" />
+                    <span class="slider round"></span>
+                </label>
+                <label class="toggle-switch">
+                    <span class="label-text">Sound</span>
+                    <input type="checkbox" class="sound-toggle" />
+                    <span class="slider round"></span>
+                </label>
+
+                <audio class="music" src="assets/sounds/music.mp3" loop></audio>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
