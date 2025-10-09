@@ -74,4 +74,41 @@ h1 {
     align-items: flex-end;
 }
 
+.grid .I {
+    background-color: #58CA85;
+}
 
+.grid .J {
+    background-color: #FBC540;
+}
+
+.grid .L {
+    background-color: #D96453;
+}
+
+.grid .O {
+    background-color: #E46880;
+}
+
+.grid .S {
+    background-color: #59BDE1;
+}
+
+.grid .Z {
+    background-color: #7B8CD2;
+}
+
+.grid .T {
+    background-color: #97D951;
+}
+
+.grid .T,
+.grid .J,
+.grid .I,
+.grid .L,
+.grid .O,
+.grid .Z,
+.grid .S {
+    box-shadow: inset 2px 2px 3px rgba(255, 255, 255, 0.2), 
+    inset -2px -2px 3px rgba(1, 8, 89, 0.2);
+}

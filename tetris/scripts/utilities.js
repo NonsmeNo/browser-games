@@ -46,3 +46,20 @@ export function getRandomElement(array) {
     const randomIndex = Math.floor(Math.random() * array.length);
     return array[randomIndex];;
 }
+
+export function getCellIndex(row, column) {
+    return row * PLAYFIELD_COLUMNS + column;
+}
+
+export function rotateMatrix(matrix) {
+    const matrixSize = matrix.length;
+    const rotatedMatrix = [];
+    for (let row = 0; row < matrixSize; ++row) {
+        rotatedMatrix[row] = [];
+        for (let column = 0; column < matrixSize; ++column) {
+            rotatedMatrix[row][column] = matrix[matrixSize - column - 1][row];
+            // поворот матрицы на 90 градусов по часовой стрелке
+        }
+    }
+    return rotatedMatrix;
+}
